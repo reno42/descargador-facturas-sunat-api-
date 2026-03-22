@@ -1,0 +1,22 @@
+{
+  "name": "sunat-invoice-downloader",
+  "version": "1.0.0",
+  "description": "A Node.js API to download invoices from the SUNAT SOL portal.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "sunat",
+    "invoice",
+    "downloader",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "puppeteer": "^22.10.0",
+    "archiver": "^7.0.1"
+  }
+}
